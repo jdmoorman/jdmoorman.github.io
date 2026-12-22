@@ -27,8 +27,6 @@
       link.href = window.location.search.match( /print-pdf/gi ) ? '{{ site.baseurl }}/assets/css/print/pdf.css' : '{{ site.baseurl }}/assets/css/print/paper.css';
       document.getElementsByTagName( 'head' )[0].appendChild( link );
     </script>
-
-    {% include analytics.html %}
   </head>
   <body>
     <div class="reveal">
