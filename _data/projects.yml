@@ -1,6 +1,6 @@
-- title: BendyArrows
+- title: Bendy Arrow
   image: /assets/images/projects/bendy-arrows.gif
-  image_alt: Solving a BendyArrows level by drawing a path through every tile
+  image_alt: Solving a Bendy Arrow level by drawing a path through every tile
   description: >-
     A puzzle game where you find a path from the arrow's tail to its head,
     visiting every tile once. It has 100+ levels, a hint engine, a puzzle
@@ -10,3 +10,16 @@
       url: https://jacob.moorman.me/bendy-arrows/
     - label: Code
       url: https://github.com/jdmoorman/bendy-arrows
+
+- title: Slab Toolkit
+  image: /assets/images/projects/slab-toolkit.svg
+  image_alt: Slab Toolkit scanning graded card cert numbers on eBay and filtering listings
+  description: >-
+    A userscript that reads PSA, CGC, TAG, and ACE slab cert numbers on eBay
+    and links straight to the grader's page. Includes market price and
+    population lookups and centering guides for PSA cert pages.
+  links:
+    - label: Install
+      url: https://github.com/jdmoorman/slab-toolkit#install
+    - label: Code
+      url: https://github.com/jdmoorman/slab-toolkit
