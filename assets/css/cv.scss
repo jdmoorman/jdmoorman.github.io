@@ -4,8 +4,19 @@
 $bg1: #FFFFFF;
 $bg2: #E0E0E0;
 
-h1, h2, h3, h4, h5, h6 {
-  margin: 0px;
+.cv-container {
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0px;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
 }
 
 .cv-contacts, .cv-dates-and-loc {
@@ -20,15 +31,6 @@ h1, h2, h3, h4, h5, h6 {
 
 .cv-name {
   font-size: 25px;
-}
-
-h2 {
-  font-size: 20px;
-  font-weight: bold;
-}
-
-h3 {
-  font-size: 18px;
 }
 
 span.avoidwrap {
