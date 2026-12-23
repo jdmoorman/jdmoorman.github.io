@@ -4,17 +4,62 @@
 $bg1: #FFFFFF;
 $bg2: #E0E0E0;
 
-h1, h2, h3, h4, h5, h6 {
-  margin: 0px;
+.cv-container {
+  font-size: 14px;
+
+  h1, h2, h3, h4, h5, h6 {
+    margin: 0px;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  h5 {
+    font-size: 14px;
+  }
+
+  ul.list-unstyled {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .col-xs-12 { flex: 0 0 100%; max-width: 100%; }
+  .col-xs-9, .col-sm-9 { flex: 0 0 75%; max-width: 75%; }
+  .col-xs-8, .col-sm-8 { flex: 0 0 66.6667%; max-width: 66.6667%; }
+  .col-xs-6, .col-sm-6 { flex: 0 0 50%; max-width: 50%; }
+  .col-xs-4, .col-sm-4 { flex: 0 0 33.3333%; max-width: 33.3333%; }
+  .col-xs-3, .col-sm-3 { flex: 0 0 25%; max-width: 25%; }
 }
 
 .cv-contacts, .cv-dates-and-loc {
   text-align: right;
 }
 
-@media (max-width: 768px) {
-  .cv-contacts, .cv-dates-and-loc {
-    text-align: left;
+@media (max-width: 640px) {
+  .cv-container .cv-masthead {
+    .col-xs-8, .col-sm-8,
+    .col-xs-4, .col-sm-4 {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+
+  .cv-contacts {
+    text-align: left !important;
+    margin-top: 8px;
   }
 }
 
@@ -22,22 +67,8 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 25px;
 }
 
-h2 {
-  font-size: 20px;
-  font-weight: bold;
-}
-
-h3 {
-  font-size: 18px;
-}
-
 span.avoidwrap {
   display: inline-block;
-}
-
-.cv-container {
-  font-size: 16px;
-  font-size: 14px;
 }
 
 .cv-masthead {
