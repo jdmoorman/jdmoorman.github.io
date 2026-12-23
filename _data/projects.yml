@@ -1,5 +1,5 @@
 - title: Bendy Arrow
-  image: /assets/images/projects/bendy-arrows.gif
+  image: /assets/images/projects/bendy-arrows.svg
   image_alt: Solving a Bendy Arrow level by drawing a path through every tile
   description: >-
     A puzzle game where you find a path from the arrow's tail to its head,
