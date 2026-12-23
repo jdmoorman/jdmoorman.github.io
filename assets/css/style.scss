@@ -247,6 +247,14 @@ nav {
     @include mobile {
       margin: 0 10px;
     }
+
+    &.active {
+      color: $blue;
+      font-weight: 600;
+      border-bottom: 2px solid $blue;
+      padding-bottom: 3px;
+      text-decoration: none;
+    }
   }
 }
 
@@ -298,6 +306,10 @@ footer {
 
 .project {
   margin-top: 2em;
+
+  &:first-child {
+    margin-top: 0;
+  }
 
   .project-image {
     display: block;

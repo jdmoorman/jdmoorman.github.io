@@ -10,7 +10,21 @@
 
       <nav>
         {% for entry in site.pages_list %}
-          <a href="{{ site.baseurl }}/{{ entry[1] }}">{{ entry[0] }}</a>
+          {% assign entry_path = "/" | append: entry[1] %}
+          {% assign is_active = false %}
+          {% if entry[1] == "" %}
+            {% if page.url == "/" or page.url == "/index.html" %}
+              {% assign is_active = true %}
+            {% endif %}
+          {% else %}
+            {% assign entry_bare = entry_path | split: "/" | join: "/" %}
+            {% assign entry_html = entry_bare | append: ".html" %}
+            {% assign page_prefix = page.url | slice: 0, entry_path.size %}
+            {% if page_prefix == entry_path or page.url == entry_bare or page.url == entry_html %}
+              {% assign is_active = true %}
+            {% endif %}
+          {% endif %}
+          <a href="{{ site.baseurl }}{{ entry_path }}"{% if is_active %} class="active" aria-current="page"{% endif %}>{{ entry[0] }}</a>
         {% endfor %}
       </nav>
     </header>
