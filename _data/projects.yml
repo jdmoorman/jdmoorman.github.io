@@ -15,9 +15,9 @@
   image: /assets/images/projects/slab-toolkit.svg
   image_alt: Slab Toolkit scanning graded card cert numbers on eBay and filtering listings
   description: >-
-    A userscript that reads PSA, CGC, TAG, and ACE slab cert numbers on eBay
-    and links straight to the grader's page. Includes market price and
-    population lookups and centering guides for PSA cert pages.
+    Reads PSA, CGC, TAG, and ACE cert numbers on eBay
+    and links to the grader's page. Includes market price and
+    population lookups.
   links:
     - label: Install
       url: https://github.com/jdmoorman/slab-toolkit#install
