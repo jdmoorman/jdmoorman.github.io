@@ -1,6 +1,6 @@
-- title: Bendy Arrow
+- title: Bendy Arrows
   image: /assets/images/projects/bendy-arrows.svg
-  image_alt: Solving a Bendy Arrow level by drawing a path through every tile
+  image_alt: Solving a Bendy Arrows level by drawing a path through every tile
   description: >-
     A puzzle game where you find a path from the arrow's tail to its head,
     visiting every tile once. It has 100+ levels, a hint engine, a puzzle
